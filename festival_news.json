@@ -1,7 +1,12 @@
 {
-  "generated": "2026-12-03T20:08:41+00:00",
+  "generated": "2026-12-04T10:13:57+00:00",
   "source": "http://sokchocf.or.kr/sokchocf/event/information",
   "items": [
+    {
+      "title": "[행사·소식] 2026 속초국제음식영화제",
+      "date": "2026-12-10",
+      "url": "http://sokchocf.or.kr/sokchocf/event/information"
+    },
     {
       "title": "[행사·소식] 2026 실향민문화 미래포럼 : 기억에서 미래로, 속초의 실향민문화를 이야기하다",
       "date": "2026-11-19",
@@ -35,11 +40,6 @@
     {
       "title": "[교육] 2026 인문학프로그램 『화목한 인문학』",
       "date": "2026-10-13",
-      "url": "http://sokchocf.or.kr/sokchocf/event/information"
-    },
-    {
-      "title": "[행사·소식] <2026 양양 로컬 트레일캠프> 참가자 모집",
-      "date": "2026-10-08",
       "url": "http://sokchocf.or.kr/sokchocf/event/information"
     }
   ]
